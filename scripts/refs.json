@@ -1,0 +1,1118 @@
+{
+  "labels": {
+    "eq:gd": {
+      "number": "(1.1)",
+      "kind": "equation",
+      "line": 158
+    },
+    "thm:main": {
+      "number": "1.1",
+      "kind": "theorem",
+      "line": 173
+    },
+    "eq:main": {
+      "number": "(1.2)",
+      "kind": "equation",
+      "line": 176
+    },
+    "thm:sc-complexity": {
+      "number": "1.2",
+      "kind": "theorem",
+      "line": 190
+    },
+    "eq:sc-complexity": {
+      "number": "(1.3)",
+      "kind": "equation",
+      "line": 197
+    },
+    "cor:last": {
+      "number": "1.3",
+      "kind": "corollary",
+      "line": 207
+    },
+    "thm:anytime": {
+      "number": "1.4",
+      "kind": "theorem",
+      "line": 220
+    },
+    "eq:anytime": {
+      "number": "(1.4)",
+      "kind": "equation",
+      "line": 223
+    },
+    "eq:outline-guarantee": {
+      "number": "(2.1)",
+      "kind": "equation",
+      "line": 290
+    },
+    "eq:outline-count": {
+      "number": "(2.2)",
+      "kind": "equation",
+      "line": 294
+    },
+    "eq:scalar-example": {
+      "number": "(2.3)",
+      "kind": "equation",
+      "line": 307
+    },
+    "eq:outline-change": {
+      "number": "(2.4)",
+      "kind": "equation",
+      "line": 316
+    },
+    "eq:curvature": {
+      "number": "(3.1)",
+      "kind": "equation",
+      "line": 434
+    },
+    "lem:random-index": {
+      "number": "3.1",
+      "kind": "lemma",
+      "line": 442
+    },
+    "eq:random-index": {
+      "number": "(3.2)",
+      "kind": "equation",
+      "line": 446
+    },
+    "sc:thm:count": {
+      "number": "3.2",
+      "kind": "theorem",
+      "line": 471
+    },
+    "eq:layer": {
+      "number": "(3.3)",
+      "kind": "equation",
+      "line": 486
+    },
+    "lem:average": {
+      "number": "3.3",
+      "kind": "lemma",
+      "line": 495
+    },
+    "sc:eq:quadratic-average": {
+      "number": "(3.4)",
+      "kind": "equation",
+      "line": 500
+    },
+    "eq:quadratic-rate": {
+      "number": "(3.5)",
+      "kind": "equation",
+      "line": 501
+    },
+    "eq:jensen": {
+      "number": "(3.6)",
+      "kind": "equation",
+      "line": 507
+    },
+    "eq:anytime-sum": {
+      "number": "(3.7)",
+      "kind": "equation",
+      "line": 572
+    },
+    "eq:anytime-max": {
+      "number": "(3.8)",
+      "kind": "equation",
+      "line": 584
+    },
+    "sc:lem:normalization": {
+      "number": "4.1",
+      "kind": "lemma",
+      "line": 607
+    },
+    "sc:eq:count-bound": {
+      "number": "(4.1)",
+      "kind": "equation",
+      "line": 615
+    },
+    "sc:eq:top-quadratic": {
+      "number": "(4.2)",
+      "kind": "equation",
+      "line": 616
+    },
+    "eq:cut-scale": {
+      "number": "(4.3)",
+      "kind": "equation",
+      "line": 653
+    },
+    "eq:F": {
+      "number": "(4.4)",
+      "kind": "equation",
+      "line": 657
+    },
+    "eq:deviation": {
+      "number": "(4.5)",
+      "kind": "equation",
+      "line": 669
+    },
+    "eq:unit": {
+      "number": "(4.6)",
+      "kind": "equation",
+      "line": 680
+    },
+    "prop:joint-upper": {
+      "number": "4.2",
+      "kind": "proposition",
+      "line": 686
+    },
+    "eq:joint-upper": {
+      "number": "(4.7)",
+      "kind": "equation",
+      "line": 688
+    },
+    "prop:joint-lower": {
+      "number": "4.3",
+      "kind": "proposition",
+      "line": 692
+    },
+    "eq:joint-lower": {
+      "number": "(4.8)",
+      "kind": "equation",
+      "line": 694
+    },
+    "lem:max-plus-excess": {
+      "number": "5.1",
+      "kind": "lemma",
+      "line": 716
+    },
+    "eq:sharp": {
+      "number": "(5.1)",
+      "kind": "equation",
+      "line": 718
+    },
+    "eq:sharp-zero": {
+      "number": "(5.2)",
+      "kind": "equation",
+      "line": 724
+    },
+    "eq:jump": {
+      "number": "(5.3)",
+      "kind": "equation",
+      "line": 759
+    },
+    "eq:one-interval": {
+      "number": "(5.4)",
+      "kind": "equation",
+      "line": 765
+    },
+    "eq:upper-ends": {
+      "number": "(5.5)",
+      "kind": "equation",
+      "line": 772
+    },
+    "eq:jensen-one": {
+      "number": "(6.1)",
+      "kind": "equation",
+      "line": 789
+    },
+    "eq:small-error": {
+      "number": "(6.2)",
+      "kind": "equation",
+      "line": 796
+    },
+    "eq:eps-integral": {
+      "number": "(6.3)",
+      "kind": "equation",
+      "line": 800
+    },
+    "eq:one-small": {
+      "number": "(6.4)",
+      "kind": "equation",
+      "line": 804
+    },
+    "eq:lambda-small": {
+      "number": "(6.5)",
+      "kind": "equation",
+      "line": 809
+    },
+    "prop:floor": {
+      "number": "6.1",
+      "kind": "proposition",
+      "line": 813
+    },
+    "eq:floor": {
+      "number": "(6.6)",
+      "kind": "equation",
+      "line": 815
+    },
+    "eq:envelope": {
+      "number": "(6.7)",
+      "kind": "equation",
+      "line": 828
+    },
+    "sc:eq:tail-update": {
+      "number": "(6.8)",
+      "kind": "equation",
+      "line": 841
+    },
+    "eq:tail-planes": {
+      "number": "(6.9)",
+      "kind": "equation",
+      "line": 842
+    },
+    "eq:compatible-1": {
+      "number": "(6.10)",
+      "kind": "equation",
+      "line": 854
+    },
+    "eq:compatible-2": {
+      "number": "(6.11)",
+      "kind": "equation",
+      "line": 855
+    },
+    "lem:gluing": {
+      "number": "6.2",
+      "kind": "lemma",
+      "line": 861
+    },
+    "eq:Y-kappa": {
+      "number": "(6.12)",
+      "kind": "equation",
+      "line": 886
+    },
+    "eq:Y-square": {
+      "number": "(6.13)",
+      "kind": "equation",
+      "line": 887
+    },
+    "eq:nu-z": {
+      "number": "(6.14)",
+      "kind": "equation",
+      "line": 893
+    },
+    "eq:nu-g": {
+      "number": "(6.15)",
+      "kind": "equation",
+      "line": 894
+    },
+    "sc:lem:ordinary": {
+      "number": "6.3",
+      "kind": "proposition",
+      "line": 897
+    },
+    "sc:eq:ordinary-gain": {
+      "number": "(6.16)",
+      "kind": "equation",
+      "line": 900
+    },
+    "eq:negative-steps": {
+      "number": "(6.17)",
+      "kind": "equation",
+      "line": 905
+    },
+    "eq:B": {
+      "number": "(6.18)",
+      "kind": "equation",
+      "line": 919
+    },
+    "lem:exceptional": {
+      "number": "6.4",
+      "kind": "lemma",
+      "line": 924
+    },
+    "eq:exception-size": {
+      "number": "(6.19)",
+      "kind": "equation",
+      "line": 926
+    },
+    "eq:T": {
+      "number": "(6.20)",
+      "kind": "equation",
+      "line": 956
+    },
+    "eq:tau": {
+      "number": "(6.21)",
+      "kind": "equation",
+      "line": 960
+    },
+    "eq:ordinary-tau": {
+      "number": "(6.22)",
+      "kind": "equation",
+      "line": 969
+    },
+    "sc:prop:working-realization": {
+      "number": "6.5",
+      "kind": "proposition",
+      "line": 975
+    },
+    "sc:eq:working-quantitative": {
+      "number": "(6.23)",
+      "kind": "equation",
+      "line": 984
+    },
+    "eq:regular": {
+      "number": "(7.1)",
+      "kind": "equation",
+      "line": 1014
+    },
+    "eq:regular-sum": {
+      "number": "(7.2)",
+      "kind": "equation",
+      "line": 1015
+    },
+    "lem:structure": {
+      "number": "7.1",
+      "kind": "lemma",
+      "line": 1029
+    },
+    "eq:levels": {
+      "number": "(7.3)",
+      "kind": "equation",
+      "line": 1032
+    },
+    "eq:levels-three": {
+      "number": "(7.4)",
+      "kind": "equation",
+      "line": 1033
+    },
+    "eq:four-shape": {
+      "number": "(7.5)",
+      "kind": "equation",
+      "line": 1037
+    },
+    "eq:four-sums": {
+      "number": "(7.6)",
+      "kind": "equation",
+      "line": 1038
+    },
+    "lem:scalar": {
+      "number": "7.2",
+      "kind": "lemma",
+      "line": 1079
+    },
+    "eq:scalar-step": {
+      "number": "(7.7)",
+      "kind": "equation",
+      "line": 1083
+    },
+    "eq:four-lengths": {
+      "number": "(7.8)",
+      "kind": "equation",
+      "line": 1084
+    },
+    "eq:scalar-points": {
+      "number": "(7.9)",
+      "kind": "equation",
+      "line": 1117
+    },
+    "eq:G-recursion": {
+      "number": "(7.10)",
+      "kind": "equation",
+      "line": 1122
+    },
+    "eq:scalar-table": {
+      "number": "(7.11)",
+      "kind": "equation",
+      "line": 1127
+    },
+    "eq:scalar-size": {
+      "number": "(7.12)",
+      "kind": "equation",
+      "line": 1139
+    },
+    "eq:weights": {
+      "number": "(7.13)",
+      "kind": "equation",
+      "line": 1147
+    },
+    "eq:four-end": {
+      "number": "(7.14)",
+      "kind": "equation",
+      "line": 1157
+    },
+    "eq:first-product": {
+      "number": "(7.15)",
+      "kind": "equation",
+      "line": 1162
+    },
+    "eq:theta-V": {
+      "number": "(7.16)",
+      "kind": "equation",
+      "line": 1168
+    },
+    "eq:mean": {
+      "number": "(7.17)",
+      "kind": "equation",
+      "line": 1172
+    },
+    "lem:gain": {
+      "number": "7.3",
+      "kind": "lemma",
+      "line": 1176
+    },
+    "sc:eq:four-gain": {
+      "number": "(7.18)",
+      "kind": "equation",
+      "line": 1178
+    },
+    "prop:five-block": {
+      "number": "7.4",
+      "kind": "proposition",
+      "line": 1212
+    },
+    "eq:mean-three": {
+      "number": "(7.19)",
+      "kind": "equation",
+      "line": 1225
+    },
+    "lem:remaining": {
+      "number": "7.5",
+      "kind": "lemma",
+      "line": 1239
+    },
+    "eq:remaining-count": {
+      "number": "(7.20)",
+      "kind": "equation",
+      "line": 1241
+    },
+    "prop:three": {
+      "number": "7.6",
+      "kind": "proposition",
+      "line": 1261
+    },
+    "eq:three": {
+      "number": "(7.21)",
+      "kind": "equation",
+      "line": 1263
+    },
+    "eq:one-level": {
+      "number": "(7.22)",
+      "kind": "equation",
+      "line": 1272
+    },
+    "eq:levels-F": {
+      "number": "(7.23)",
+      "kind": "equation",
+      "line": 1277
+    },
+    "lem:few": {
+      "number": "7.7",
+      "kind": "lemma",
+      "line": 1304
+    },
+    "eq:few": {
+      "number": "(7.24)",
+      "kind": "equation",
+      "line": 1306
+    },
+    "eq:support": {
+      "number": "(A.1)",
+      "kind": "equation",
+      "line": 1439
+    },
+    "eq:plane-gradient": {
+      "number": "(A.2)",
+      "kind": "equation",
+      "line": 1444
+    },
+    "eq:projection": {
+      "number": "(A.3)",
+      "kind": "equation",
+      "line": 1450
+    },
+    "eq:projection-norm": {
+      "number": "(A.4)",
+      "kind": "equation",
+      "line": 1451
+    },
+    "lem:arc-small": {
+      "number": "A.1",
+      "kind": "lemma",
+      "line": 1456
+    },
+    "eq:plane-step": {
+      "number": "(A.5)",
+      "kind": "equation",
+      "line": 1458
+    },
+    "eq:arc-angle": {
+      "number": "(A.6)",
+      "kind": "equation",
+      "line": 1475
+    },
+    "sc:lem:arc": {
+      "number": "A.2",
+      "kind": "lemma",
+      "line": 1501
+    },
+    "eq:back-product": {
+      "number": "(A.7)",
+      "kind": "equation",
+      "line": 1535
+    },
+    "sc:lem:ramp": {
+      "number": "A.3",
+      "kind": "lemma",
+      "line": 1554
+    },
+    "eq:ramp-x": {
+      "number": "(A.8)",
+      "kind": "equation",
+      "line": 1558
+    },
+    "eq:ramp-g": {
+      "number": "(A.9)",
+      "kind": "equation",
+      "line": 1559
+    },
+    "sc:eq:ramp-height": {
+      "number": "(A.10)",
+      "kind": "equation",
+      "line": 1560
+    },
+    "eq:ramp-small": {
+      "number": "(A.11)",
+      "kind": "equation",
+      "line": 1569
+    },
+    "eq:t-bound": {
+      "number": "(A.12)",
+      "kind": "equation",
+      "line": 1604
+    },
+    "eq:small-coordinates": {
+      "number": "(A.13)",
+      "kind": "equation",
+      "line": 1611
+    },
+    "eq:ordinary-first": {
+      "number": "(A.14)",
+      "kind": "equation",
+      "line": 1615
+    },
+    "lem:first-point": {
+      "number": "A.4",
+      "kind": "lemma",
+      "line": 1636
+    },
+    "eq:first-g": {
+      "number": "(A.15)",
+      "kind": "equation",
+      "line": 1639
+    },
+    "eq:first-z": {
+      "number": "(A.16)",
+      "kind": "equation",
+      "line": 1640
+    },
+    "eq:first-upper": {
+      "number": "(A.17)",
+      "kind": "equation",
+      "line": 1641
+    },
+    "eq:first-lower": {
+      "number": "(A.18)",
+      "kind": "equation",
+      "line": 1644
+    },
+    "eq:nu": {
+      "number": "(B.1)",
+      "kind": "equation",
+      "line": 1671
+    },
+    "eq:nu-second": {
+      "number": "(B.2)",
+      "kind": "equation",
+      "line": 1672
+    },
+    "sc:lem:bad-block": {
+      "number": "B.1",
+      "kind": "lemma",
+      "line": 1675
+    },
+    "eq:run-cost": {
+      "number": "(B.3)",
+      "kind": "equation",
+      "line": 1678
+    },
+    "lem:choice": {
+      "number": "B.2",
+      "kind": "lemma",
+      "line": 1718
+    },
+    "lem:several": {
+      "number": "B.3",
+      "kind": "lemma",
+      "line": 1737
+    },
+    "eq:all-blocks": {
+      "number": "(B.4)",
+      "kind": "equation",
+      "line": 1759
+    },
+    "eq:rare": {
+      "number": "(B.5)",
+      "kind": "equation",
+      "line": 1766
+    },
+    "eq:interpolate": {
+      "number": "(C.1)",
+      "kind": "equation",
+      "line": 1809
+    },
+    "eq:Phi": {
+      "number": "(C.2)",
+      "kind": "equation",
+      "line": 1814
+    },
+    "eq:last-vector": {
+      "number": "(C.3)",
+      "kind": "equation",
+      "line": 1819
+    },
+    "lem:directions": {
+      "number": "C.1",
+      "kind": "lemma",
+      "line": 1827
+    },
+    "eq:phi-value": {
+      "number": "(C.4)",
+      "kind": "equation",
+      "line": 1829
+    },
+    "lem:matching": {
+      "number": "C.2",
+      "kind": "lemma",
+      "line": 1861
+    },
+    "eq:input-g": {
+      "number": "(C.5)",
+      "kind": "equation",
+      "line": 1865
+    },
+    "eq:four-input": {
+      "number": "(C.6)",
+      "kind": "equation",
+      "line": 1866
+    },
+    "sc:lem:four-phase": {
+      "number": "C.3",
+      "kind": "lemma",
+      "line": 1902
+    },
+    "eq:edge-g": {
+      "number": "(C.7)",
+      "kind": "equation",
+      "line": 1905
+    },
+    "eq:edge-z": {
+      "number": "(C.8)",
+      "kind": "equation",
+      "line": 1906
+    },
+    "sc:eq:four-edge": {
+      "number": "(C.9)",
+      "kind": "equation",
+      "line": 1909
+    }
+  },
+  "proofs": {
+    "lem:random-index": {
+      "start": 450,
+      "refs": [
+        "eq:random-index"
+      ],
+      "end": 464
+    },
+    "lem:average": {
+      "start": 504,
+      "refs": [
+        "eq:jensen",
+        "eq:layer",
+        "eq:quadratic-rate",
+        "eq:random-index",
+        "sc:eq:quadratic-average"
+      ],
+      "end": 529
+    },
+    "thm:sc-complexity": {
+      "start": 531,
+      "refs": [
+        "eq:jensen",
+        "eq:quadratic-rate",
+        "eq:sc-complexity",
+        "lem:average",
+        "lem:random-index",
+        "sc:thm:count"
+      ],
+      "end": 544
+    },
+    "thm:main": {
+      "start": 549,
+      "refs": [
+        "eq:curvature",
+        "eq:main",
+        "thm:sc-complexity"
+      ],
+      "end": 558
+    },
+    "cor:last": {
+      "start": 560,
+      "refs": [
+        "thm:main",
+        "thm:sc-complexity"
+      ],
+      "end": 564
+    },
+    "thm:anytime": {
+      "start": 568,
+      "refs": [
+        "cor:last",
+        "eq:anytime",
+        "eq:anytime-max",
+        "eq:anytime-sum",
+        "eq:curvature",
+        "eq:layer",
+        "eq:random-index",
+        "sc:thm:count"
+      ],
+      "end": 596
+    },
+    "sc:lem:normalization": {
+      "start": 619,
+      "refs": [
+        "eq:random-index",
+        "sc:eq:count-bound",
+        "sc:eq:quadratic-average",
+        "sc:eq:top-quadratic",
+        "sc:thm:count"
+      ],
+      "end": 640
+    },
+    "sc:thm:count": {
+      "start": 702,
+      "refs": [
+        "eq:joint-lower",
+        "eq:joint-upper",
+        "sc:lem:normalization",
+        "sc:thm:count"
+      ],
+      "end": 705
+    },
+    "lem:max-plus-excess": {
+      "start": 722,
+      "refs": [
+        "eq:sharp",
+        "eq:sharp-zero"
+      ],
+      "end": 748
+    },
+    "prop:joint-upper": {
+      "start": 750,
+      "refs": [
+        "eq:joint-upper",
+        "eq:jump",
+        "eq:one-interval",
+        "eq:sharp",
+        "eq:unit",
+        "eq:upper-ends"
+      ],
+      "end": 783
+    },
+    "lem:gluing": {
+      "start": 867,
+      "refs": [
+        "eq:compatible-1",
+        "eq:compatible-2",
+        "eq:envelope",
+        "eq:tail-planes",
+        "sc:eq:tail-update"
+      ],
+      "end": 880
+    },
+    "lem:exceptional": {
+      "start": 930,
+      "refs": [
+        "eq:Y-kappa",
+        "eq:exception-size",
+        "eq:lambda-small",
+        "sc:eq:count-bound",
+        "sc:eq:quadratic-average",
+        "sc:eq:top-quadratic"
+      ],
+      "end": 950
+    },
+    "prop:floor": {
+      "start": 992,
+      "refs": [
+        "sc:eq:working-quantitative"
+      ],
+      "end": 997
+    },
+    "lem:structure": {
+      "start": 1043,
+      "refs": [
+        "eq:four-shape",
+        "eq:four-sums",
+        "eq:regular",
+        "eq:regular-sum"
+      ],
+      "end": 1062
+    },
+    "lem:scalar": {
+      "start": 1087,
+      "refs": [
+        "eq:Y-square",
+        "eq:scalar-step"
+      ],
+      "end": 1112
+    },
+    "lem:gain": {
+      "start": 1182,
+      "refs": [
+        "eq:G-recursion",
+        "eq:four-end",
+        "eq:four-lengths",
+        "eq:mean",
+        "eq:regular",
+        "eq:regular-sum",
+        "eq:scalar-points",
+        "eq:theta-V",
+        "eq:weights",
+        "lem:structure"
+      ],
+      "end": 1208
+    },
+    "lem:remaining": {
+      "start": 1245,
+      "refs": [
+        "eq:regular-sum"
+      ],
+      "end": 1259
+    },
+    "prop:three": {
+      "start": 1267,
+      "refs": [
+        "eq:four-end",
+        "eq:four-shape",
+        "eq:four-sums",
+        "eq:levels",
+        "eq:levels-F",
+        "eq:levels-three",
+        "eq:mean-three",
+        "eq:one-level",
+        "eq:one-small",
+        "eq:remaining-count",
+        "eq:scalar-size",
+        "eq:tau",
+        "eq:three",
+        "lem:structure",
+        "prop:five-block",
+        "sc:eq:four-gain",
+        "sc:prop:working-realization"
+      ],
+      "end": 1298
+    },
+    "lem:few": {
+      "start": 1310,
+      "refs": [
+        "eq:eps-integral",
+        "eq:few",
+        "eq:layer",
+        "eq:unit",
+        "lem:exceptional",
+        "sc:eq:count-bound"
+      ],
+      "end": 1337
+    },
+    "prop:joint-lower": {
+      "start": 1339,
+      "refs": [
+        "eq:eps-integral",
+        "eq:few",
+        "eq:floor",
+        "eq:joint-lower",
+        "eq:three"
+      ],
+      "end": 1353
+    },
+    "lem:arc-small": {
+      "start": 1463,
+      "refs": [
+        "eq:arc-angle",
+        "eq:plane-gradient",
+        "eq:plane-step",
+        "eq:projection",
+        "eq:projection-norm",
+        "sc:fig:arc"
+      ],
+      "end": 1499
+    },
+    "sc:lem:arc": {
+      "start": 1513,
+      "refs": [
+        "eq:Y-kappa",
+        "eq:Y-square",
+        "eq:back-product",
+        "eq:plane-step",
+        "eq:support",
+        "lem:arc-small"
+      ],
+      "end": 1547
+    },
+    "sc:lem:ramp": {
+      "start": 1564,
+      "refs": [
+        "eq:B",
+        "eq:ramp-g",
+        "eq:ramp-small",
+        "eq:ramp-x",
+        "eq:tail-planes",
+        "sc:eq:ramp-height",
+        "sc:eq:tail-update"
+      ],
+      "end": 1588
+    },
+    "sc:lem:ordinary": {
+      "start": 1608,
+      "refs": [
+        "eq:compatible-1",
+        "eq:compatible-2",
+        "eq:negative-steps",
+        "eq:nu-g",
+        "eq:nu-z",
+        "eq:ordinary-first",
+        "eq:ramp-x",
+        "eq:t-bound",
+        "sc:eq:ordinary-gain",
+        "sc:lem:arc",
+        "sc:lem:ramp"
+      ],
+      "end": 1634
+    },
+    "lem:first-point": {
+      "start": 1648,
+      "refs": [
+        "eq:first-g",
+        "eq:first-lower",
+        "eq:first-upper",
+        "eq:first-z",
+        "eq:ordinary-first",
+        "eq:plane-gradient",
+        "eq:plane-step",
+        "eq:projection",
+        "eq:small-coordinates",
+        "sc:lem:arc"
+      ],
+      "end": 1658
+    },
+    "sc:lem:bad-block": {
+      "start": 1683,
+      "refs": [
+        "eq:compatible-1",
+        "eq:compatible-2",
+        "eq:nu",
+        "eq:nu-g",
+        "eq:nu-second",
+        "eq:nu-z",
+        "eq:ramp-x",
+        "eq:run-cost",
+        "sc:lem:ramp"
+      ],
+      "end": 1696
+    },
+    "lem:choice": {
+      "start": 1722,
+      "refs": [
+        "eq:nu",
+        "eq:nu-g",
+        "eq:nu-second",
+        "eq:nu-z",
+        "sc:lem:bad-block",
+        "sc:lem:ordinary"
+      ],
+      "end": 1731
+    },
+    "lem:several": {
+      "start": 1744,
+      "refs": [
+        "eq:random-index"
+      ],
+      "end": 1752
+    },
+    "sc:prop:working-realization": {
+      "start": 1754,
+      "refs": [
+        "eq:all-blocks",
+        "eq:lambda-small",
+        "eq:one-small",
+        "eq:ordinary-tau",
+        "eq:rare",
+        "eq:run-cost",
+        "lem:choice",
+        "lem:exceptional",
+        "lem:gluing",
+        "lem:several",
+        "sc:eq:working-quantitative"
+      ],
+      "end": 1789
+    },
+    "lem:directions": {
+      "start": 1833,
+      "refs": [
+        "eq:Phi",
+        "eq:interpolate",
+        "eq:last-vector",
+        "eq:phi-value",
+        "eq:scalar-size",
+        "eq:scalar-table",
+        "eq:tail-planes",
+        "eq:weights"
+      ],
+      "end": 1857
+    },
+    "lem:matching": {
+      "start": 1869,
+      "refs": [
+        "eq:G-recursion",
+        "eq:compatible-1",
+        "eq:compatible-2",
+        "eq:four-end",
+        "eq:four-input",
+        "eq:four-lengths",
+        "eq:input-g",
+        "eq:interpolate",
+        "eq:last-vector",
+        "eq:phi-value"
+      ],
+      "end": 1898
+    },
+    "sc:lem:four-phase": {
+      "start": 1913,
+      "refs": [
+        "eq:edge-g",
+        "eq:edge-z",
+        "eq:first-product",
+        "eq:phi-value",
+        "eq:regular",
+        "eq:scalar-size",
+        "eq:scalar-table",
+        "eq:weights",
+        "sc:eq:four-edge"
+      ],
+      "end": 1931
+    },
+    "prop:five-block": {
+      "start": 1933,
+      "refs": [
+        "eq:edge-g",
+        "eq:edge-z",
+        "eq:first-g",
+        "eq:first-lower",
+        "eq:first-upper",
+        "eq:first-z",
+        "eq:four-input",
+        "eq:input-g",
+        "eq:nu-g",
+        "eq:nu-z",
+        "lem:directions",
+        "lem:first-point",
+        "lem:matching",
+        "lem:structure",
+        "sc:lem:four-phase",
+        "sc:lem:ordinary"
+      ],
+      "end": 1946
+    }
+  }
+}

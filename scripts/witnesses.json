@@ -1,0 +1,2116 @@
+{
+  "cor:last/lean/eq:main": [
+    "corollary_1_3",
+    "lastIterate",
+    "convex"
+  ],
+  "cor:last/lean/eq:sc-complexity": [
+    "corollary_1_3",
+    "lastIterate",
+    "stronglyConvex"
+  ],
+  "lem:arc-small/lean/eq:Y-kappa": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Arc.wideData",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "lem:arc-small/lean/eq:Y-square": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Arc.wideData",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "lem:arc-small/lean/eq:cut-scale": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Λ"
+  ],
+  "lem:arc-small/lean/eq:outline-guarantee": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Arc.wideData",
+    "random"
+  ],
+  "lem:arc-small/lean/eq:random-index": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Arc.wideData",
+    "random"
+  ],
+  "lem:arc-small/lean/eq:support": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Arc.runBound",
+    "Arc.velLip",
+    "Arc.asGradient",
+    "Arc.projection"
+  ],
+  "lem:arc-small/lean/sc:eq:count-bound": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Data.std"
+  ],
+  "lem:arc-small/lean/sc:eq:top-quadratic": [
+    "lemma_A_1",
+    "Arc.arcSmall",
+    "Data.std"
+  ],
+  "lem:arc-small/paper/sc:fig:arc": [],
+  "lem:average/lean/eq:outline-guarantee": [
+    "lemma_3_3",
+    "random"
+  ],
+  "lem:average/paper/eq:jensen": [
+    "lemma_3_3",
+    "Kernel.quadraticAverage",
+    "Kernel.averageBound",
+    "Kernel.sandwichAvg",
+    "Reduction.jensenChain"
+  ],
+  "lem:choice/lean/eq:B": [
+    "lemma_B_2",
+    "bad",
+    "mu"
+  ],
+  "lem:choice/lean/eq:T": [
+    "lemma_B_2",
+    "assembly",
+    "admissibleT"
+  ],
+  "lem:choice/lean/eq:Y-kappa": [
+    "lemma_B_2",
+    "blockChoice",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "lem:choice/lean/eq:Y-square": [
+    "lemma_B_2",
+    "blockChoice",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "lem:choice/lean/eq:compatible-1": [
+    "lemma_B_2",
+    "fits"
+  ],
+  "lem:choice/lean/eq:compatible-2": [
+    "lemma_B_2",
+    "fits"
+  ],
+  "lem:choice/lean/eq:cut-scale": [
+    "lemma_B_2",
+    "Y",
+    "Λ"
+  ],
+  "lem:choice/lean/eq:ordinary-tau": [
+    "lemma_B_2",
+    "ordinary"
+  ],
+  "lem:choice/lean/eq:outline-guarantee": [
+    "lemma_B_2",
+    "blockChoice",
+    "random"
+  ],
+  "lem:choice/lean/eq:random-index": [
+    "lemma_B_2",
+    "blockChoice",
+    "random"
+  ],
+  "lem:choice/lean/eq:run-cost": [
+    "lemma_B_2",
+    "Join.badBlock"
+  ],
+  "lem:choice/lean/eq:tail-planes": [
+    "lemma_B_2",
+    "assembly",
+    "Block.ok"
+  ],
+  "lem:choice/lean/eq:tau": [
+    "lemma_B_2",
+    "assembly",
+    "tau"
+  ],
+  "lem:choice/lean/sc:eq:count-bound": [
+    "lemma_B_2",
+    "Data.std"
+  ],
+  "lem:choice/lean/sc:eq:tail-update": [
+    "lemma_B_2",
+    "assembly",
+    "Block.ok"
+  ],
+  "lem:choice/lean/sc:eq:top-quadratic": [
+    "lemma_B_2",
+    "Data.std"
+  ],
+  "lem:directions/lean/eq:G-recursion": [
+    "lemma_C_1",
+    "Five.G"
+  ],
+  "lem:directions/lean/eq:Y-kappa": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:directions/lean/eq:Y-square": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:directions/lean/eq:cut-scale": [
+    "lemma_C_1",
+    "P",
+    "Λ"
+  ],
+  "lem:directions/lean/eq:deviation": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "G3",
+    "regular",
+    "deviation"
+  ],
+  "lem:directions/lean/eq:first-product": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.formsBlock",
+    "SeqFive.normInitial",
+    "SeqFive.initProd"
+  ],
+  "lem:directions/lean/eq:four-end": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "SeqFive.endError"
+  ],
+  "lem:directions/lean/eq:four-lengths": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "Five.valid",
+    "scalar"
+  ],
+  "lem:directions/lean/eq:four-shape": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.activeEq",
+    "Split.shape"
+  ],
+  "lem:directions/lean/eq:four-sums": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.activeEq",
+    "Split.shape"
+  ],
+  "lem:directions/lean/eq:levels": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Split.pivots"
+  ],
+  "lem:directions/lean/eq:levels-three": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Split.pivots"
+  ],
+  "lem:directions/lean/eq:outline-guarantee": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "random"
+  ],
+  "lem:directions/lean/eq:random-index": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "random"
+  ],
+  "lem:directions/lean/eq:regular": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.activeEq",
+    "SeqFive.full",
+    "SeqFive.skip",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "lem:directions/lean/eq:regular-sum": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.activeEq",
+    "SeqFive.full",
+    "SeqFive.skip",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "lem:directions/lean/eq:scalar-points": [
+    "lemma_C_1",
+    "Five.block",
+    "Five.x"
+  ],
+  "lem:directions/lean/eq:scalar-step": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "Five.valid",
+    "scalar"
+  ],
+  "lem:directions/lean/lem:structure": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Geometry.structureData"
+  ],
+  "lem:directions/lean/sc:eq:count-bound": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "Data.std"
+  ],
+  "lem:directions/lean/sc:eq:tail-update": [
+    "lemma_C_1",
+    "Block.ok"
+  ],
+  "lem:directions/lean/sc:eq:top-quadratic": [
+    "lemma_C_1",
+    "SeqFive.directions",
+    "Data.std"
+  ],
+  "lem:exceptional/lean/eq:B": [
+    "lemma_6_4",
+    "mu"
+  ],
+  "lem:exceptional/lean/eq:Y-square": [
+    "lemma_6_4",
+    "exceptional",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "lem:exceptional/lean/eq:cut-scale": [
+    "lemma_6_4",
+    "Λ"
+  ],
+  "lem:exceptional/lean/eq:outline-guarantee": [
+    "lemma_6_4",
+    "exceptional",
+    "random"
+  ],
+  "lem:exceptional/lean/eq:random-index": [
+    "lemma_6_4",
+    "exceptional",
+    "random"
+  ],
+  "lem:exceptional/lean/eq:small-error": [
+    "lemma_6_4",
+    "errorTerm"
+  ],
+  "lem:exceptional/lean/lem:average": [
+    "lemma_6_4",
+    "exceptional",
+    "topBudget",
+    "Kernel.quadraticAverage"
+  ],
+  "lem:exceptional/paper/sc:eq:quadratic-average": [
+    "lemma_6_4",
+    "exceptional",
+    "topBudget",
+    "Kernel.quadraticAverage",
+    "Kernel.averageBound"
+  ],
+  "lem:few/lean/eq:B": [
+    "lemma_7_7",
+    "Few.few",
+    "Few.priceBound",
+    "Few.longCount",
+    "mu"
+  ],
+  "lem:few/lean/eq:cut-scale": [
+    "lemma_7_7",
+    "Few.few",
+    "Few.priceBound",
+    "Few.longCount",
+    "Λ"
+  ],
+  "lem:few/lean/eq:deviation": [
+    "lemma_7_7",
+    "total",
+    "deviation"
+  ],
+  "lem:few/lean/eq:exception-size": [
+    "lemma_7_7",
+    "Few.few",
+    "Few.priceBound",
+    "Few.longCount",
+    "exceptional"
+  ],
+  "lem:few/lean/eq:outline-guarantee": [
+    "lemma_7_7",
+    "Few.few",
+    "Few.errBound",
+    "random"
+  ],
+  "lem:few/lean/eq:random-index": [
+    "lemma_7_7",
+    "Few.few",
+    "Few.errBound",
+    "random"
+  ],
+  "lem:few/lean/eq:small-error": [
+    "lemma_7_7",
+    "Few.few",
+    "errorTerm"
+  ],
+  "lem:few/lean/sc:eq:top-quadratic": [
+    "lemma_7_7",
+    "Few.few",
+    "Data.std"
+  ],
+  "lem:first-point/lean/eq:B": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Four.built",
+    "Join.valid",
+    "mu"
+  ],
+  "lem:first-point/lean/eq:cut-scale": [
+    "lemma_A_4",
+    "firstBounds",
+    "Λ"
+  ],
+  "lem:first-point/lean/eq:ordinary-tau": [
+    "lemma_A_4",
+    "ordinary"
+  ],
+  "lem:first-point/lean/sc:eq:count-bound": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Data.std"
+  ],
+  "lem:first-point/lean/sc:eq:top-quadratic": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Data.std"
+  ],
+  "lem:first-point/lean/sc:lem:ordinary": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Four.constructed"
+  ],
+  "lem:first-point/paper/eq:plane-gradient": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Four.firstOfBuilt",
+    "Four.lowerPlane",
+    "planeGrad"
+  ],
+  "lem:first-point/paper/eq:projection": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Arc.arcData",
+    "Arc.supportNorm",
+    "Arc.projection"
+  ],
+  "lem:first-point/paper/sc:lem:arc": [
+    "lemma_A_4",
+    "Four.fourBlock",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Arc.arcData"
+  ],
+  "lem:gain/lean/eq:Phi": [
+    "lemma_7_3",
+    "Five.block",
+    "Five.phi"
+  ],
+  "lem:gain/lean/eq:Y-kappa": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:gain/lean/eq:Y-square": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:gain/lean/eq:cut-scale": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Λ"
+  ],
+  "lem:gain/lean/eq:deviation": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.fluctuation",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "deviation"
+  ],
+  "lem:gain/lean/eq:first-product": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.normLogs",
+    "SeqFive.normInitial",
+    "SeqFive.initProd"
+  ],
+  "lem:gain/lean/eq:four-shape": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Split.shape"
+  ],
+  "lem:gain/lean/eq:four-sums": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Split.shape"
+  ],
+  "lem:gain/lean/eq:levels": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.fluctuation",
+    "Split.pivots"
+  ],
+  "lem:gain/lean/eq:levels-three": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "SeqFive.fluctuation",
+    "Split.pivots"
+  ],
+  "lem:gain/lean/eq:outline-guarantee": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "random"
+  ],
+  "lem:gain/lean/eq:random-index": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "random"
+  ],
+  "lem:gain/lean/eq:scalar-step": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Five.valid",
+    "scalar"
+  ],
+  "lem:gain/lean/sc:eq:count-bound": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Data.std"
+  ],
+  "lem:gain/lean/sc:eq:four-gain": [
+    "lemma_7_3",
+    "SeqFive.fiveGain"
+  ],
+  "lem:gain/lean/sc:eq:top-quadratic": [
+    "lemma_7_3",
+    "SeqFive.fiveGain",
+    "Data.std"
+  ],
+  "lem:gluing/lean/eq:gd": [
+    "lemma_6_2",
+    "Glue.gluing",
+    "Glue.realization",
+    "updateEq"
+  ],
+  "lem:matching/lean/eq:Phi": [
+    "lemma_C_2",
+    "Five.block",
+    "Five.phi"
+  ],
+  "lem:matching/lean/eq:Y-kappa": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:matching/lean/eq:Y-square": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:matching/lean/eq:cut-scale": [
+    "lemma_C_2",
+    "Five.block",
+    "Five.g",
+    "P",
+    "Λ"
+  ],
+  "lem:matching/lean/eq:deviation": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "G3",
+    "regular",
+    "deviation"
+  ],
+  "lem:matching/lean/eq:first-product": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.zFloor",
+    "SeqFive.initProd"
+  ],
+  "lem:matching/lean/eq:four-shape": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "Split.shape"
+  ],
+  "lem:matching/lean/eq:four-sums": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "Split.shape"
+  ],
+  "lem:matching/lean/eq:levels": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "Five.valid",
+    "Split.valid",
+    "Split.pivots"
+  ],
+  "lem:matching/lean/eq:levels-three": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "Five.valid",
+    "Split.valid",
+    "Split.pivots"
+  ],
+  "lem:matching/lean/eq:outline-guarantee": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.hScale",
+    "random"
+  ],
+  "lem:matching/lean/eq:random-index": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.hScale",
+    "random"
+  ],
+  "lem:matching/lean/eq:regular": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.zFloor",
+    "SeqFive.sizeS",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "lem:matching/lean/eq:regular-sum": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.zFloor",
+    "SeqFive.sizeS",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "lem:matching/lean/eq:scalar-points": [
+    "lemma_C_2",
+    "Five.block",
+    "Five.x"
+  ],
+  "lem:matching/lean/eq:scalar-step": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "Five.valid",
+    "scalar"
+  ],
+  "lem:matching/lean/eq:scalar-table": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.zFloor",
+    "SeqFive.propagate",
+    "SeqFive.spanEstimate",
+    "SeqFive.gLimit",
+    "SeqFive.table"
+  ],
+  "lem:matching/lean/eq:tail-planes": [
+    "lemma_C_2",
+    "Block.ok"
+  ],
+  "lem:matching/lean/eq:weights": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.embedDot"
+  ],
+  "lem:matching/lean/lem:directions": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.matching",
+    "SeqFive.formsBlock"
+  ],
+  "lem:matching/lean/lem:structure": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Geometry.structureData"
+  ],
+  "lem:matching/lean/sc:eq:count-bound": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "Data.std"
+  ],
+  "lem:matching/lean/sc:eq:tail-update": [
+    "lemma_C_2",
+    "Block.ok"
+  ],
+  "lem:matching/lean/sc:eq:top-quadratic": [
+    "lemma_C_2",
+    "SeqFive.compatibility",
+    "Data.std"
+  ],
+  "lem:random-index/lean/eq:outline-guarantee": [
+    "lemma_3_1",
+    "random"
+  ],
+  "lem:remaining/lean/eq:cut-scale": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "preGood",
+    "G1",
+    "long",
+    "Y",
+    "Λ"
+  ],
+  "lem:remaining/lean/eq:deviation": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "regular",
+    "deviation"
+  ],
+  "lem:remaining/lean/eq:outline-guarantee": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "random"
+  ],
+  "lem:remaining/lean/eq:random-index": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "random"
+  ],
+  "lem:remaining/lean/eq:regular": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "Runs.partCount",
+    "Runs.freeCount",
+    "Runs.runBound",
+    "Runs.massBound",
+    "regularIntervals"
+  ],
+  "lem:remaining/lean/eq:remaining-count": [
+    "lemma_7_5",
+    "Runs.remaining"
+  ],
+  "lem:remaining/lean/sc:eq:count-bound": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "Data.std"
+  ],
+  "lem:remaining/lean/sc:eq:top-quadratic": [
+    "lemma_7_5",
+    "Runs.remaining",
+    "Data.std"
+  ],
+  "lem:scalar/lean/eq:Y-kappa": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "lem:scalar/lean/eq:cut-scale": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Back.sizeY",
+    "Λ"
+  ],
+  "lem:scalar/lean/eq:deviation": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "G3",
+    "regular",
+    "deviation"
+  ],
+  "lem:scalar/lean/eq:four-lengths": [
+    "lemma_7_2",
+    "scalar"
+  ],
+  "lem:scalar/lean/eq:levels": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Split.pivots"
+  ],
+  "lem:scalar/lean/eq:levels-three": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Split.pivots"
+  ],
+  "lem:scalar/lean/eq:outline-guarantee": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Back.scalarRun",
+    "random"
+  ],
+  "lem:scalar/lean/eq:random-index": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Back.scalarRun",
+    "random"
+  ],
+  "lem:scalar/lean/sc:eq:count-bound": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Data.std"
+  ],
+  "lem:scalar/lean/sc:eq:top-quadratic": [
+    "lemma_7_2",
+    "Back.scalarLemma",
+    "Data.std"
+  ],
+  "lem:several/lean/eq:outline-guarantee": [
+    "lemma_B_3",
+    "random"
+  ],
+  "lem:structure/lean/eq:deviation": [
+    "lemma_7_1",
+    "G3",
+    "regular",
+    "deviation"
+  ],
+  "lem:structure/lean/eq:levels": [
+    "lemma_7_1",
+    "Split.pivots"
+  ],
+  "lem:structure/lean/eq:levels-three": [
+    "lemma_7_1",
+    "Split.pivots"
+  ],
+  "lem:structure/lean/sc:eq:count-bound": [
+    "lemma_7_1",
+    "Geometry.structureLemma",
+    "Geometry.structureData",
+    "Data.std"
+  ],
+  "lem:structure/lean/sc:eq:top-quadratic": [
+    "lemma_7_1",
+    "Geometry.structureLemma",
+    "Geometry.structureData",
+    "Data.std"
+  ],
+  "prop:five-block/lean/eq:G-recursion": [
+    "proposition_7_4",
+    "Five.block",
+    "Five.g",
+    "Five.G"
+  ],
+  "prop:five-block/lean/eq:Phi": [
+    "proposition_7_4",
+    "Five.block",
+    "Five.phi"
+  ],
+  "prop:five-block/lean/eq:Y-kappa": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "prop:five-block/lean/eq:Y-square": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.endPos",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "prop:five-block/lean/eq:compatible-1": [
+    "proposition_7_4",
+    "fits"
+  ],
+  "prop:five-block/lean/eq:compatible-2": [
+    "proposition_7_4",
+    "fits"
+  ],
+  "prop:five-block/lean/eq:cut-scale": [
+    "proposition_7_4",
+    "Λ"
+  ],
+  "prop:five-block/lean/eq:deviation": [
+    "proposition_7_4",
+    "G3",
+    "regular",
+    "deviation"
+  ],
+  "prop:five-block/lean/eq:four-end": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.endPos",
+    "SeqFive.endError"
+  ],
+  "prop:five-block/lean/eq:four-lengths": [
+    "proposition_7_4",
+    "scalar"
+  ],
+  "prop:five-block/lean/eq:four-shape": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "Split.shape"
+  ],
+  "prop:five-block/lean/eq:four-sums": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "Split.shape"
+  ],
+  "prop:five-block/lean/eq:levels": [
+    "proposition_7_4",
+    "Split.pivots"
+  ],
+  "prop:five-block/lean/eq:levels-three": [
+    "proposition_7_4",
+    "Split.pivots"
+  ],
+  "prop:five-block/lean/eq:ordinary-tau": [
+    "proposition_7_4",
+    "ordinary"
+  ],
+  "prop:five-block/lean/eq:outline-guarantee": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "random"
+  ],
+  "prop:five-block/lean/eq:random-index": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "random"
+  ],
+  "prop:five-block/lean/eq:regular": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.entryOrdinary",
+    "SeqFive.startRange",
+    "SeqFive.rightSize",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "prop:five-block/lean/eq:regular-sum": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.entryOrdinary",
+    "SeqFive.startRange",
+    "SeqFive.rightSize",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "prop:five-block/lean/eq:scalar-points": [
+    "proposition_7_4",
+    "Five.block",
+    "Five.x"
+  ],
+  "prop:five-block/lean/eq:scalar-step": [
+    "proposition_7_4",
+    "scalar"
+  ],
+  "prop:five-block/lean/eq:tail-planes": [
+    "proposition_7_4",
+    "Block.ok"
+  ],
+  "prop:five-block/lean/eq:tau": [
+    "proposition_7_4",
+    "tau"
+  ],
+  "prop:five-block/lean/sc:eq:count-bound": [
+    "proposition_7_4",
+    "Data.std"
+  ],
+  "prop:five-block/lean/sc:eq:four-edge": [
+    "proposition_7_4",
+    "SeqFive.fiveBlock",
+    "SeqFive.blockSmall",
+    "SeqFive.edgeBounds"
+  ],
+  "prop:five-block/lean/sc:eq:tail-update": [
+    "proposition_7_4",
+    "Block.ok"
+  ],
+  "prop:five-block/lean/sc:eq:top-quadratic": [
+    "proposition_7_4",
+    "Data.std"
+  ],
+  "prop:five-block/paper/eq:first-g": [
+    "proposition_7_4",
+    "Four.fourBlock",
+    "Four.firstOfBuilt",
+    "Four.firstInners"
+  ],
+  "prop:five-block/paper/eq:first-lower": [
+    "proposition_7_4",
+    "Four.fourBlock",
+    "Four.firstOfBuilt",
+    "Four.lowerPlane"
+  ],
+  "prop:five-block/paper/eq:first-upper": [
+    "proposition_7_4",
+    "Four.fourBlock",
+    "Four.firstOfBuilt",
+    "Four.startBounds"
+  ],
+  "prop:five-block/paper/eq:first-z": [
+    "proposition_7_4",
+    "Four.fourBlock",
+    "Four.firstOfBuilt",
+    "Four.firstInners"
+  ],
+  "prop:five-block/paper/sc:lem:ordinary": [
+    "proposition_7_4",
+    "Four.fourBlock",
+    "Four.constructed"
+  ],
+  "prop:floor/lean/eq:F": [
+    "proposition_6_1",
+    "F"
+  ],
+  "prop:floor/lean/eq:T": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "admissibleT"
+  ],
+  "prop:floor/lean/eq:compatible-1": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "fits"
+  ],
+  "prop:floor/lean/eq:compatible-2": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "fits"
+  ],
+  "prop:floor/lean/eq:cut-scale": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "P",
+    "Λ"
+  ],
+  "prop:floor/lean/eq:floor": [
+    "proposition_6_1",
+    "lowerThreshold"
+  ],
+  "prop:floor/lean/eq:negative-steps": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Level.termLe",
+    "negEvent"
+  ],
+  "prop:floor/lean/eq:nu-g": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Block.small"
+  ],
+  "prop:floor/lean/eq:nu-z": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Block.small"
+  ],
+  "prop:floor/lean/eq:ordinary-tau": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "ordinary"
+  ],
+  "prop:floor/lean/eq:outline-guarantee": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "random"
+  ],
+  "prop:floor/lean/eq:random-index": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "random"
+  ],
+  "prop:floor/lean/eq:small-error": [
+    "proposition_6_1",
+    "errorTerm"
+  ],
+  "prop:floor/lean/eq:tail-planes": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Block.ok"
+  ],
+  "prop:floor/lean/eq:tau": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "tau"
+  ],
+  "prop:floor/lean/sc:eq:count-bound": [
+    "proposition_6_1",
+    "uniformAt",
+    "Data.std"
+  ],
+  "prop:floor/lean/sc:eq:tail-update": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Block.ok"
+  ],
+  "prop:floor/lean/sc:eq:top-quadratic": [
+    "proposition_6_1",
+    "uniformAt",
+    "Data.std"
+  ],
+  "prop:floor/lean/sc:lem:ordinary": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Four.ordinaryBlocks"
+  ],
+  "prop:floor/lean/sc:prop:working-realization": [
+    "proposition_6_1",
+    "lowerThreshold",
+    "Level.floorFrom",
+    "Chain.assembleEstimate"
+  ],
+  "prop:joint-lower/lean/eq:F": [
+    "proposition_4_3",
+    "joint",
+    "F"
+  ],
+  "prop:joint-lower/lean/eq:cut-scale": [
+    "proposition_4_3",
+    "jointLower",
+    "Few.lowerFrom",
+    "Few.jointEstimate",
+    "Few.lowerThree",
+    "Few.riskInt",
+    "Few.preBorel",
+    "Λ"
+  ],
+  "prop:joint-lower/lean/eq:deviation": [
+    "proposition_4_3",
+    "total",
+    "deviation"
+  ],
+  "prop:joint-lower/lean/eq:outline-guarantee": [
+    "proposition_4_3",
+    "jointLower",
+    "Few.lowerFrom",
+    "Few.setup",
+    "random"
+  ],
+  "prop:joint-lower/lean/eq:random-index": [
+    "proposition_4_3",
+    "jointLower",
+    "Few.lowerFrom",
+    "Few.setup",
+    "random"
+  ],
+  "prop:joint-lower/lean/eq:small-error": [
+    "proposition_4_3",
+    "jointLower",
+    "Few.lowerFrom",
+    "errorTerm"
+  ],
+  "prop:joint-lower/lean/lem:few": [
+    "proposition_4_3",
+    "jointLower",
+    "Few.lowerFrom",
+    "Few.few"
+  ],
+  "prop:joint-lower/lean/prop:floor": [
+    "proposition_4_3",
+    "jointLower",
+    "lowerThreshold"
+  ],
+  "prop:joint-lower/lean/prop:three": [
+    "proposition_4_3",
+    "jointLower",
+    "lowerThree"
+  ],
+  "prop:joint-lower/lean/sc:eq:count-bound": [
+    "proposition_4_3",
+    "highAt",
+    "Data.std"
+  ],
+  "prop:joint-lower/lean/sc:eq:top-quadratic": [
+    "proposition_4_3",
+    "highAt",
+    "Data.std"
+  ],
+  "prop:joint-upper/lean/eq:F": [
+    "proposition_4_2",
+    "Upper.upper",
+    "F"
+  ],
+  "prop:joint-upper/lean/eq:cut-scale": [
+    "proposition_4_2",
+    "Upper.upper",
+    "P",
+    "Λ"
+  ],
+  "prop:joint-upper/lean/eq:deviation": [
+    "proposition_4_2",
+    "Upper.upper",
+    "deviation"
+  ],
+  "prop:joint-upper/lean/eq:outline-guarantee": [
+    "proposition_4_2",
+    "Upper.upper",
+    "random"
+  ],
+  "prop:joint-upper/lean/eq:random-index": [
+    "proposition_4_2",
+    "Upper.upper",
+    "random"
+  ],
+  "prop:joint-upper/lean/sc:eq:count-bound": [
+    "proposition_4_2",
+    "Data.std"
+  ],
+  "prop:joint-upper/lean/sc:eq:top-quadratic": [
+    "proposition_4_2",
+    "Data.std"
+  ],
+  "prop:joint-upper/paper/eq:one-interval": [
+    "proposition_4_2",
+    "Upper.upper",
+    "allJumps",
+    "oneInterval"
+  ],
+  "prop:joint-upper/paper/eq:sharp": [
+    "proposition_4_2",
+    "Upper.upper",
+    "allJumps",
+    "sharp"
+  ],
+  "prop:three/lean/eq:F": [
+    "proposition_7_6",
+    "three",
+    "F"
+  ],
+  "prop:three/lean/eq:T": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "Level.separateCost",
+    "Level.partAdmit",
+    "admissibleT"
+  ],
+  "prop:three/lean/eq:Y-kappa": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "prop:three/lean/eq:Y-square": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "prop:three/lean/eq:cut-scale": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "P",
+    "Λ"
+  ],
+  "prop:three/lean/eq:deviation": [
+    "proposition_7_6",
+    "missed",
+    "regular",
+    "deviation"
+  ],
+  "prop:three/lean/eq:four-lengths": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "scalar"
+  ],
+  "prop:three/lean/eq:mean": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "mean"
+  ],
+  "prop:three/lean/eq:negative-steps": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "Level.ordinaryCost",
+    "Level.termBonus",
+    "negEvent"
+  ],
+  "prop:three/lean/eq:outline-guarantee": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "random"
+  ],
+  "prop:three/lean/eq:random-index": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "random"
+  ],
+  "prop:three/lean/eq:regular": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "Level.truncated",
+    "Level.crossing",
+    "Level.chunkPartial",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "prop:three/lean/eq:regular-sum": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Level.combine",
+    "Level.truncated",
+    "Level.crossing",
+    "Level.chunkPartial",
+    "SeqFive.pivotCost",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "prop:three/lean/eq:scalar-step": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "scalar"
+  ],
+  "prop:three/lean/eq:small-error": [
+    "proposition_7_6",
+    "errorTerm"
+  ],
+  "prop:three/lean/eq:theta-V": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "theta"
+  ],
+  "prop:three/lean/lem:remaining": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Runs.remaining"
+  ],
+  "prop:three/lean/lem:scalar": [
+    "proposition_7_6",
+    "lowerThree",
+    "Level.threeFrom",
+    "Back.scalarLemma"
+  ],
+  "prop:three/lean/sc:eq:count-bound": [
+    "proposition_7_6",
+    "centralAt",
+    "Data.std"
+  ],
+  "prop:three/lean/sc:eq:top-quadratic": [
+    "proposition_7_6",
+    "centralAt",
+    "Data.std"
+  ],
+  "prop:three/paper/eq:four-end": [
+    "proposition_7_6",
+    "lowerThree",
+    "oneThreshold",
+    "Level.oneLevelFrom",
+    "Level.plan",
+    "SeqFive.orthogonal",
+    "SeqFive.endForm"
+  ],
+  "prop:three/paper/eq:scalar-size": [
+    "proposition_7_6",
+    "lowerThree",
+    "oneThreshold",
+    "Level.oneLevelFrom",
+    "Level.plan",
+    "Level.upperGain",
+    "Level.gainRatio",
+    "SeqFive.normStart",
+    "SeqFive.initSize"
+  ],
+  "prop:three/paper/prop:five-block": [
+    "proposition_7_6",
+    "lowerThree",
+    "oneThreshold",
+    "Level.oneLevelFrom",
+    "SeqFive.fiveBlock"
+  ],
+  "prop:three/paper/sc:eq:four-gain": [
+    "proposition_7_6",
+    "lowerThree",
+    "oneThreshold",
+    "Level.oneLevelFrom",
+    "SeqFive.fiveGain"
+  ],
+  "prop:three/paper/sc:prop:working-realization": [
+    "proposition_7_6",
+    "lowerThree",
+    "oneThreshold",
+    "Level.oneLevelFrom",
+    "Chain.assembleEstimate"
+  ],
+  "sc:lem:arc/lean/eq:cut-scale": [
+    "lemma_A_2",
+    "Λ"
+  ],
+  "sc:lem:arc/lean/eq:outline-guarantee": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Arc.parameters",
+    "Arc.wideData",
+    "random"
+  ],
+  "sc:lem:arc/lean/eq:plane-gradient": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Arc.arcData",
+    "planeGrad"
+  ],
+  "sc:lem:arc/lean/eq:projection": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Arc.arcData",
+    "Arc.supportNorm",
+    "Arc.projection"
+  ],
+  "sc:lem:arc/lean/eq:projection-norm": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Arc.arcData",
+    "Arc.supportNorm",
+    "Arc.projection"
+  ],
+  "sc:lem:arc/lean/eq:random-index": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Arc.parameters",
+    "Arc.wideData",
+    "random"
+  ],
+  "sc:lem:arc/lean/sc:eq:count-bound": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Data.std"
+  ],
+  "sc:lem:arc/lean/sc:eq:top-quadratic": [
+    "lemma_A_2",
+    "Arc.arcTrajectory",
+    "Data.std"
+  ],
+  "sc:lem:bad-block/lean/eq:B": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "mu"
+  ],
+  "sc:lem:bad-block/lean/eq:Y-kappa": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Ramp.size",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:lem:bad-block/lean/eq:Y-square": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Ramp.size",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:lem:bad-block/lean/eq:cut-scale": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Λ"
+  ],
+  "sc:lem:bad-block/lean/eq:outline-guarantee": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Join.lambdaBig",
+    "random"
+  ],
+  "sc:lem:bad-block/lean/eq:ramp-g": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Ramp.rampData"
+  ],
+  "sc:lem:bad-block/lean/eq:random-index": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Join.lambdaBig",
+    "random"
+  ],
+  "sc:lem:bad-block/lean/eq:tail-planes": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Block.ok"
+  ],
+  "sc:lem:bad-block/lean/sc:eq:count-bound": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Data.std"
+  ],
+  "sc:lem:bad-block/lean/sc:eq:ramp-height": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Ramp.rampData"
+  ],
+  "sc:lem:bad-block/lean/sc:eq:tail-update": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Block.ok"
+  ],
+  "sc:lem:bad-block/lean/sc:eq:top-quadratic": [
+    "lemma_B_1",
+    "Join.badBlock",
+    "Data.std"
+  ],
+  "sc:lem:four-phase/lean/eq:G-recursion": [
+    "lemma_C_3",
+    "Five.block",
+    "Five.g",
+    "Five.G"
+  ],
+  "sc:lem:four-phase/lean/eq:Phi": [
+    "lemma_C_3",
+    "Five.block",
+    "Five.phi"
+  ],
+  "sc:lem:four-phase/lean/eq:Y-kappa": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "sc:lem:four-phase/lean/eq:Y-square": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "scaleInequalities"
+  ],
+  "sc:lem:four-phase/lean/eq:cut-scale": [
+    "lemma_C_3",
+    "Five.block",
+    "Five.g",
+    "P",
+    "Λ"
+  ],
+  "sc:lem:four-phase/lean/eq:deviation": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "SeqFive.rightSize",
+    "deviation"
+  ],
+  "sc:lem:four-phase/lean/eq:four-lengths": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Five.valid",
+    "scalar"
+  ],
+  "sc:lem:four-phase/lean/eq:four-shape": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "Split.shape"
+  ],
+  "sc:lem:four-phase/lean/eq:four-sums": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "Split.shape"
+  ],
+  "sc:lem:four-phase/lean/eq:last-vector": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "SeqFive.penaltyBounds",
+    "SeqFive.lastNorm",
+    "SeqFive.lastClose",
+    "SeqFive.lastDiff"
+  ],
+  "sc:lem:four-phase/lean/eq:levels": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Five.valid",
+    "Split.valid",
+    "Split.pivots"
+  ],
+  "sc:lem:four-phase/lean/eq:levels-three": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Five.valid",
+    "Split.valid",
+    "Split.pivots"
+  ],
+  "sc:lem:four-phase/lean/eq:outline-guarantee": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "random"
+  ],
+  "sc:lem:four-phase/lean/eq:random-index": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Back.sizeY",
+    "random"
+  ],
+  "sc:lem:four-phase/lean/eq:regular-sum": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "SeqFive.rightSize",
+    "Geometry.balance",
+    "regularIntervals"
+  ],
+  "sc:lem:four-phase/lean/eq:scalar-points": [
+    "lemma_C_3",
+    "Five.block",
+    "Five.x"
+  ],
+  "sc:lem:four-phase/lean/eq:scalar-step": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Five.valid",
+    "scalar"
+  ],
+  "sc:lem:four-phase/lean/lem:directions": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.edgeBounds",
+    "SeqFive.chargeEdge",
+    "SeqFive.activeEq"
+  ],
+  "sc:lem:four-phase/lean/lem:structure": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "SeqFive.finer",
+    "SeqFive.precision",
+    "Geometry.structureData"
+  ],
+  "sc:lem:four-phase/lean/sc:eq:count-bound": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Data.std"
+  ],
+  "sc:lem:four-phase/lean/sc:eq:top-quadratic": [
+    "lemma_C_3",
+    "SeqFive.edges",
+    "Data.std"
+  ],
+  "sc:lem:normalization/lean/eq:outline-guarantee": [
+    "lemma_4_1",
+    "random"
+  ],
+  "sc:lem:normalization/lean/lem:average": [
+    "lemma_4_1",
+    "normalization",
+    "Kernel.quadraticAverage"
+  ],
+  "sc:lem:normalization/paper/sc:eq:quadratic-average": [
+    "lemma_4_1",
+    "normalization",
+    "Kernel.quadraticAverage",
+    "Kernel.averageBound"
+  ],
+  "sc:lem:normalization/paper/sc:thm:count": [],
+  "sc:lem:ordinary/lean/eq:B": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.built",
+    "Join.valid",
+    "mu"
+  ],
+  "sc:lem:ordinary/lean/eq:Y-kappa": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.zones",
+    "Arc.parameters",
+    "scaleBounds"
+  ],
+  "sc:lem:ordinary/lean/eq:Y-square": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.zones",
+    "Arc.parameters",
+    "scaleBounds"
+  ],
+  "sc:lem:ordinary/lean/eq:cut-scale": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.built",
+    "Λ"
+  ],
+  "sc:lem:ordinary/lean/eq:ordinary-tau": [
+    "proposition_6_3",
+    "ordinary"
+  ],
+  "sc:lem:ordinary/lean/eq:outline-guarantee": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.zones",
+    "random"
+  ],
+  "sc:lem:ordinary/lean/eq:plane-gradient": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.compatible",
+    "Four.endDot",
+    "planeGrad"
+  ],
+  "sc:lem:ordinary/lean/eq:plane-step": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.built",
+    "Four.planar",
+    "planeRun"
+  ],
+  "sc:lem:ordinary/lean/eq:projection": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.ok",
+    "Four.support",
+    "Arc.projection"
+  ],
+  "sc:lem:ordinary/lean/eq:projection-norm": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.ok",
+    "Four.support",
+    "Arc.projection"
+  ],
+  "sc:lem:ordinary/lean/eq:ramp-g": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Ramp.rampData"
+  ],
+  "sc:lem:ordinary/lean/eq:random-index": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.zones",
+    "random"
+  ],
+  "sc:lem:ordinary/lean/eq:small-coordinates": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.small",
+    "Four.firstSize",
+    "Four.scaled"
+  ],
+  "sc:lem:ordinary/lean/eq:support": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.ok",
+    "Four.support",
+    "Arc.projection"
+  ],
+  "sc:lem:ordinary/lean/eq:tail-planes": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Block.ok"
+  ],
+  "sc:lem:ordinary/lean/eq:tau": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "tau"
+  ],
+  "sc:lem:ordinary/lean/sc:eq:count-bound": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Data.std"
+  ],
+  "sc:lem:ordinary/lean/sc:eq:ramp-height": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Ramp.rampData"
+  ],
+  "sc:lem:ordinary/lean/sc:eq:tail-update": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Block.ok"
+  ],
+  "sc:lem:ordinary/lean/sc:eq:top-quadratic": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Data.std"
+  ],
+  "sc:lem:ordinary/paper/eq:negative-steps": [
+    "proposition_6_3",
+    "ordinary",
+    "tau",
+    "negEvent"
+  ],
+  "sc:lem:ordinary/paper/eq:ordinary-first": [
+    "proposition_6_3",
+    "Four.ordinaryBlocks",
+    "Four.constructed",
+    "Four.makeBlock",
+    "Four.gain",
+    "Four.startBounds"
+  ],
+  "sc:lem:ramp/lean/eq:Y-kappa": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Ramp.rampData",
+    "Ramp.size",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:lem:ramp/lean/eq:Y-square": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Ramp.rampData",
+    "Ramp.size",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:lem:ramp/lean/eq:cut-scale": [
+    "lemma_A_3",
+    "Y",
+    "Λ"
+  ],
+  "sc:lem:ramp/lean/eq:outline-guarantee": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Ramp.rampData",
+    "Ramp.build",
+    "random"
+  ],
+  "sc:lem:ramp/lean/eq:random-index": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Ramp.rampData",
+    "Ramp.build",
+    "random"
+  ],
+  "sc:lem:ramp/lean/sc:eq:count-bound": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Data.std"
+  ],
+  "sc:lem:ramp/lean/sc:eq:top-quadratic": [
+    "lemma_A_3",
+    "Ramp.ramp",
+    "Data.std"
+  ],
+  "sc:lem:ramp/paper/eq:tail-planes": [],
+  "sc:lem:ramp/paper/sc:eq:tail-update": [],
+  "sc:prop:working-realization/lean/eq:B": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "mu"
+  ],
+  "sc:prop:working-realization/lean/eq:T": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "admissibleT"
+  ],
+  "sc:prop:working-realization/lean/eq:Y-kappa": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:prop:working-realization/lean/eq:Y-square": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "sizeLambda",
+    "scaleInequalities"
+  ],
+  "sc:prop:working-realization/lean/eq:compatible-1": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "fits"
+  ],
+  "sc:prop:working-realization/lean/eq:compatible-2": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "fits"
+  ],
+  "sc:prop:working-realization/lean/eq:cut-scale": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Λ"
+  ],
+  "sc:prop:working-realization/lean/eq:negative-steps": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Chain.avgCost",
+    "Chain.costCompare",
+    "Chain.bigFee",
+    "Chain.tauCost",
+    "negEvent"
+  ],
+  "sc:prop:working-realization/lean/eq:nu": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "bad",
+    "Block.absolute"
+  ],
+  "sc:prop:working-realization/lean/eq:nu-g": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Block.small"
+  ],
+  "sc:prop:working-realization/lean/eq:nu-second": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "bad",
+    "Block.absolute"
+  ],
+  "sc:prop:working-realization/lean/eq:nu-z": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Block.small"
+  ],
+  "sc:prop:working-realization/lean/eq:outline-guarantee": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "random"
+  ],
+  "sc:prop:working-realization/lean/eq:random-index": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "random"
+  ],
+  "sc:prop:working-realization/lean/eq:small-error": [
+    "proposition_6_5",
+    "errorTerm"
+  ],
+  "sc:prop:working-realization/lean/eq:tail-planes": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Block.ok"
+  ],
+  "sc:prop:working-realization/lean/eq:tau": [
+    "proposition_6_5",
+    "tau"
+  ],
+  "sc:prop:working-realization/lean/sc:eq:count-bound": [
+    "proposition_6_5",
+    "Data.std"
+  ],
+  "sc:prop:working-realization/lean/sc:eq:tail-update": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Block.ok"
+  ],
+  "sc:prop:working-realization/lean/sc:eq:top-quadratic": [
+    "proposition_6_5",
+    "Data.std"
+  ],
+  "sc:prop:working-realization/lean/sc:lem:bad-block": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Join.badBlock"
+  ],
+  "sc:prop:working-realization/lean/sc:lem:ordinary": [
+    "proposition_6_5",
+    "Four.ordinaryBlocks"
+  ],
+  "sc:prop:working-realization/paper/lem:choice": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Chain.simultaneous",
+    "blockChoice"
+  ],
+  "sc:prop:working-realization/paper/lem:exceptional": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "rareEstimate",
+    "exceptional"
+  ],
+  "sc:prop:working-realization/paper/lem:gluing": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Chain.simultaneous",
+    "Chain.draw",
+    "Glue.gluing"
+  ],
+  "sc:prop:working-realization/paper/lem:several": [
+    "proposition_6_5",
+    "Chain.assembleEstimate",
+    "Chain.simultaneous",
+    "Chain.reuse",
+    "several"
+  ],
+  "sc:thm:count/lean/eq:F": [
+    "theorem_3_2",
+    "countByContradiction",
+    "joint",
+    "F"
+  ],
+  "sc:thm:count/lean/eq:deviation": [
+    "theorem_3_2",
+    "countByContradiction",
+    "Few.massTotal",
+    "deviation"
+  ],
+  "sc:thm:count/lean/eq:outline-count": [
+    "theorem_3_2",
+    "countByContradiction"
+  ],
+  "sc:thm:count/lean/eq:outline-guarantee": [
+    "theorem_3_2",
+    "random"
+  ],
+  "sc:thm:count/lean/eq:random-index": [
+    "theorem_3_2",
+    "random"
+  ],
+  "sc:thm:count/lean/prop:joint-lower": [
+    "theorem_3_2",
+    "countByContradiction",
+    "jointLower"
+  ],
+  "sc:thm:count/lean/prop:joint-upper": [
+    "theorem_3_2",
+    "countByContradiction",
+    "Upper.upper"
+  ],
+  "sc:thm:count/lean/sc:eq:count-bound": [
+    "theorem_3_2",
+    "countByContradiction",
+    "Data.std"
+  ],
+  "sc:thm:count/lean/sc:eq:top-quadratic": [
+    "theorem_3_2",
+    "countByContradiction",
+    "Data.std"
+  ],
+  "sc:thm:count/paper/sc:thm:count": [
+    "theorem_3_2"
+  ],
+  "thm:anytime/lean/eq:outline-count": [
+    "theorem_1_4",
+    "anytime",
+    "countByContradiction"
+  ],
+  "thm:anytime/lean/eq:outline-guarantee": [
+    "theorem_1_4",
+    "anytime",
+    "anytimeOfCount",
+    "CountBound",
+    "random"
+  ],
+  "thm:main/lean/eq:sc-complexity": [
+    "theorem_1_1",
+    "convex",
+    "stronglyConvex"
+  ],
+  "thm:sc-complexity/lean/eq:outline-count": [
+    "theorem_1_2",
+    "stronglyConvex",
+    "countByContradiction"
+  ],
+  "thm:sc-complexity/lean/eq:outline-guarantee": [
+    "theorem_1_2",
+    "stronglyConvex",
+    "strongOfCount",
+    "CountBound",
+    "random"
+  ],
+  "thm:sc-complexity/lean/eq:random-index": [
+    "theorem_1_2",
+    "stronglyConvex",
+    "strongOfCount",
+    "CountBound",
+    "random"
+  ],
+  "thm:sc-complexity/paper/eq:quadratic-rate": [
+    "theorem_1_2",
+    "stronglyConvex",
+    "countByContradiction",
+    "normalization",
+    "Kernel.quadraticAverage",
+    "Kernel.rateFromAverage"
+  ]
+}

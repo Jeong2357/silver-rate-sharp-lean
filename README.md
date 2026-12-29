@@ -2,8 +2,8 @@
 
 Yechan Jeong and Youngjoon Hong
 
-This repository formalizes the 33 numbered results of *Silver rate is sharp for gradient descent* in Lean 4. The formal proofs follow the manuscript. The source corresponds to the version of 28 December 2026. The SHA-256 digest of the bytes in `main.tex` preceding the first `\section*{Statements and Declarations}` is
-`0e745f537eb6d5aac6f77d5a0ba8d1068affd468bcd5766dd8ee35de5cdedb23`.
+This repository formalizes the 33 numbered results of *Silver rate is sharp for gradient descent* in Lean 4. The formal proofs follow the manuscript [arXiv:2611.30100v3](https://arxiv.org/abs/2611.30100v3). The SHA-256 digest of the bytes in its source `main.tex` preceding the first `\section*{Statements and Declarations}` is
+`07a618452446b196f4dafa639b2527ca14fcf10ef03069ce94c7268ba3b8fc06`.
 
 For every predetermined real schedule of length $n \ge 1$, the worst normalized best-iterate error on smooth convex functions is at least $c n^{-p}$, where $p = \log_2(1+\sqrt{2})$ and $c>0$ is absolute. The error at time $i$ is $2(f(x_i)-f(x_\star))/(L\lVert x_0-x_\star\rVert^2)$. The minimum is taken over $0 \le i \le n$ before the supremum over positive finite dimensions, convex functions with $L$-Lipschitz gradient, minimizers and distinct starting points. The remaining main results concern strongly convex objectives, the last iterate and infinite schedules.
 

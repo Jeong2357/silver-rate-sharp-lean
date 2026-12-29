@@ -103,7 +103,7 @@ theorem theorem_3_2 :
   ∀ A : ℝ, 0 < A → A ≤ κ → N h w A ≤ C * (n:ℝ) * A^(-r) := countByContradiction
 
 /-- Lemma 3.3 (`lem:average`).
-Suppose κ ≥ 1, 0 < ε ≤ 1 and σ satisfies (3.2). For 1 ≤ A ≤ κ both ∫_{1/κ}^{1/A}
+Let κ ≥ 1, 0 < ε ≤ 1, and let h ∈ ℝⁿ and σ satisfy (3.2). For 1 ≤ A ≤ κ both ∫_{1/κ}^{1/A}
 𝔼∑_{i≤σ}[log(1+λ|hᵢ|)+(log|1−λhᵢ|)⁻] dλ/λ and log(κ/A) log(1/ε) are at most (C/A)∫₀ᴬ N(u) du.
 
 In Lean, `random κ ε h w` gives (3.2). λ is `t`, the negative part is `loss`, the expected sum

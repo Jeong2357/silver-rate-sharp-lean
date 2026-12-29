@@ -6,7 +6,7 @@ import re
 import sys
 
 
-DIGEST = "0e745f537eb6d5aac6f77d5a0ba8d1068affd468bcd5766dd8ee35de5cdedb23"
+DIGEST = "07a618452446b196f4dafa639b2527ca14fcf10ef03069ce94c7268ba3b8fc06"
 
 
 def extract(path):
@@ -45,7 +45,7 @@ def extract(path):
             proofs[proof]["end"] = i
             proof = None
         elif proof:
-            for ref in re.findall(r"\\(?:[cC]ref|eqref)\*?\{([^}]+)\}", line):
+            for ref in re.findall(r"\\(?:[cC]ref|labelcref|eqref)\*?\{([^}]+)\}", line):
                 proofs[proof]["refs"].extend(s.strip() for s in ref.split(","))
     assert len(proofs) == 33 and len(labels) == 141
     assert set(proofs) == {k for k, v in labels.items() if v["kind"] != "equation"}

@@ -113,7 +113,7 @@ def main():
     print('Outline-only displays', sorted(unused))
     print('Citations by proof and label:', count, 'first hits:', hit,
           'behind numbered boundaries:', indirect, 'other:', count - hit - indirect)
-    print('Figure 2')
+    print('Figure 1')
     figure(g)
     errors.extend('stale: ' + k for k in set(expected) - checked)
     for name, proof in refs['proofs'].items():

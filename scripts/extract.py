@@ -6,7 +6,7 @@ import re
 import sys
 
 
-DIGEST = "07a618452446b196f4dafa639b2527ca14fcf10ef03069ce94c7268ba3b8fc06"
+DIGEST = "99411c7f19e903803371bb8ffbdf55f98846367d2d41fee232783dd3eb8006f6"
 
 
 def extract(path):

@@ -69,8 +69,9 @@ n satisfy sup 2(f(xₙ)−f(x⋆))/(L‖x₀−x⋆‖²) ≥ c n^(−2p/(1+p)),
 In Lean, hᵢ is `h (i−1)`, the supremum is `R` with `false` on the prefix of length n, and
 `Set.Infinite` quantifies the lengths.
 
-Proof. Test the Huber function (sumFloor, maxFloor). Apply the count bound at record steps
-(recordCost), then argue by contradiction on late prefixes (anytimeOfCount). -/
+Proof. Test a quadratic (sumFloor) and the function with derivative min{x,1} (maxFloor).
+Apply the count bound at record steps (recordCost), then argue by contradiction on late
+prefixes (anytimeOfCount). -/
 theorem theorem_1_4 :
   ∃ c > 0, ∀ L > 0, ∀ h : ℕ → ℝ, {n : ℕ | 1 ≤ n ∧
   ENNReal.ofReal (c * (n:ℝ)^(-(2*p/(1+p)))) ≤ R L (fun i : Fin n => h i.val) false}.Infinite := anytime
@@ -82,8 +83,8 @@ is a random σ ∈ {0,…,n} with 𝔼‖x_σ−x⋆‖² ≤ ε‖x₀−x⋆�
 In Lean, `guarantee κ 1 ε h true` is the premise. `w` is the law of σ on `Time n` and `random κ
 ε h w` is (3.2).
 
-Proof. Separate the error vectors (Reduction.separator). Combine finitely many instances
-orthogonally (Reduction.mixture) and apply the guarantee (Reduction.randomIndex). -/
+Proof. Prove convexity by orthogonal sums (Reduction.mixture). Apply the guarantee,
+separate the error vectors (Reduction.separator) and handle x₀ = x⋆ (Reduction.randomIndex). -/
 theorem lemma_3_1 :
   ∀ κ ≥ (1:ℝ), ∀ ε > 0, ∀ n : ℕ, ∀ h : Fin n → ℝ,
   guarantee κ 1 ε h true → ∃ w, random κ ε h w := Reduction.randomIndex

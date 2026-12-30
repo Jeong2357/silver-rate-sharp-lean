@@ -43,22 +43,22 @@
     "eq:outline-guarantee": {
       "number": "(2.1)",
       "kind": "equation",
-      "line": 286
+      "line": 325
     },
     "eq:outline-count": {
       "number": "(2.2)",
       "kind": "equation",
-      "line": 290
+      "line": 329
     },
     "eq:scalar-example": {
       "number": "(2.3)",
       "kind": "equation",
-      "line": 301
+      "line": 348
     },
     "eq:outline-change": {
       "number": "(2.4)",
       "kind": "equation",
-      "line": 310
+      "line": 357
     },
     "eq:curvature": {
       "number": "(3.1)",

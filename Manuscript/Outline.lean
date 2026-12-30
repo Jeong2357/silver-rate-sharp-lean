@@ -131,21 +131,27 @@ theorem constantUpper {κ ε : ℝ} (hk : 1 ≤ κ) (hL : 0 < L) (he : 0 < ε)
   linarith
 
 /-- Constant-step lower complexity, even with a best-iterate guarantee. -/
-theorem constantLower {κ ε b : ℝ} (hk : 4 ≤ κ) (hL : 0 < L) (he : 0 < ε)
+theorem constantLower {κ ε b : ℝ} (hk : 2 ≤ κ) (hL : 0 < L) (he : 0 < ε)
     (n : ℕ) (hg : guarantee κ L ε (fun _ : Fin n => b) true) :
     κ*log (1/ε) ≤ 8*n := by
   let d := b*L
   have hp : 0 < κ := by linarith
   have h₁ : 1/κ ≤ 1 := (div_le_iff₀ hp).mpr (by linarith)
-  have ha : 0 < 1-2/κ := sub_pos.mpr ((div_lt_one hp).mpr (by linarith))
-  obtain ⟨t,ht,hd⟩ : ∃ t ∈ Set.Icc (1/κ) 1, 1-2/κ ≤ |1-t*d| := by
-    rcases le_total d 2 with h|h
-    · exact ⟨1/κ,⟨le_rfl,h₁⟩,le_trans (by rw [one_div,inv_mul_eq_div];gcongr) (le_abs_self _)⟩
-    exact ⟨1,⟨h₁,le_rfl⟩,by linarith [neg_le_abs (1-1*d),show 0 < 2/κ by positivity]⟩
+  -- One of the endpoint curvatures gives a multiplier of magnitude at least a.
+  let a := (κ-1)/(κ+1)
+  have ha : 0 < a := div_pos (by linarith) (by linarith)
+  have ha' : a ≤ 1 := (div_le_one (by linarith : 0 < κ+1)).mpr (by linarith)
+  have heq : a*(κ+1) = κ-1 := div_mul_cancel₀ _ (by linarith)
+  obtain ⟨t,ht,hd⟩ : ∃ t ∈ Set.Icc (1/κ) 1, a ≤ |1-t*d| := by
+    rcases le_total d (1+a) with h|h
+    · refine ⟨1/κ,⟨le_rfl,h₁⟩,le_trans ?_ (le_abs_self _)⟩
+      rw [one_div,inv_mul_eq_div,le_sub_comm,div_le_iff₀ hp]
+      nlinarith
+    exact ⟨1,⟨h₁,le_rfl⟩,by linarith [neg_le_abs (1-1*d)]⟩
   obtain ⟨w,hw⟩ := Reduction.randomIndex κ (by linarith) ε he n _ (guaranteeScale hL _ hg)
-  have hz : (1-2/κ)^(2*n) ≤ ε := by
+  have hz : a^(2*n) ≤ ε := by
     apply le_trans _ (Reduction.quadratic_random (by linarith) hw ht)
-    rw [expectation,← one_mul ((1-2/κ)^(2*n)),← hw.1.2,Finset.sum_mul]
+    rw [expectation,← one_mul (a^(2*n)),← hw.1.2,Finset.sum_mul]
     apply Finset.sum_le_sum
     intro i _
     apply mul_le_mul_of_nonneg_left _ (hw.1.1 i)
@@ -153,20 +159,21 @@ theorem constantLower {κ ε b : ℝ} (hk : 4 ≤ κ) (hL : 0 < L) (he : 0 < ε)
     rw [hh, Reduction.quadraticMultiplier,List.ofFn_const,List.take_replicate,
       min_eq_left (Nat.le_of_lt_succ i.isLt),List.map_replicate,List.prod_replicate]
     rw [mul_comm 2,pow_mul]
-    rw [hw.1.2]
     rw [← sq_abs ((1-t*d)^i.val),abs_pow]
     apply pow_le_pow_left₀ (by positivity)
-    exact (pow_le_pow_of_le_one ha.le (by linarith [show 0 < 2/κ by positivity]) (Nat.le_of_lt_succ i.isLt)).trans (pow_le_pow_left₀ ha.le hd _)
+    exact (pow_le_pow_of_le_one ha.le ha' (Nat.le_of_lt_succ i.isLt)).trans (pow_le_pow_left₀ ha.le hd _)
   have hlog := log_le_log (pow_pos ha (2*n)) hz
   rw [log_pow,Nat.cast_mul,Nat.cast_ofNat] at hlog
   have hl := log_le_sub_one_of_pos (inv_pos.mpr ha)
   rw [log_inv] at hl
-  have hu : (1-2/κ)⁻¹ ≤ 1+4/κ := by
+  have hu : a⁻¹ ≤ 1+4/κ := by
     rw [inv_le_iff_one_le_mul₀ ha]
+    unfold a
+    have hpos : 0 < κ+1 := by linarith
     field_simp
     nlinarith
   rw [one_div,log_inv]
-  have hq : -log (1-2/κ)*κ ≤ 4 := (le_div_iff₀ hp).mp (by linarith)
+  have hq : -log a*κ ≤ 4 := (le_div_iff₀ hp).mp (by linarith)
   nlinarith only [mul_le_mul_of_nonneg_right hlog hp.le,mul_le_mul_of_nonneg_left hq (Nat.cast_nonneg (α:=ℝ) n)]
 end
 end Manuscript.Outline
@@ -357,7 +364,7 @@ def splitClaim : Prop := ∀ a b h j : ℝ, 0 < a → 0 < b → 0 < h →
 def slack (a b : ℝ) := log ((a+b+1)/(a*b))-gamma*((a+b+1)^r-a^r-b^r)
 def changeClaim : Prop := (∀ a b : ℝ, 0 < a → 0 < b → 0 ≤ slack a b) ∧ slack rho rho = 0
 def excessClaim : Prop := ∃ c > 0, ∀ y ≥ (1:ℝ), ∀ a b : ℝ, 0 < a → 0 < b →
-  y^((-2:ℝ)/5) < |a-rho| ∨ y^((-2:ℝ)/5) < |b-rho| → c*y^((-4:ℝ)/5) ≤ slack a b
+  y^((-4:ℝ)/5) < (a-rho)^2+(b-rho)^2 → c*y^((-4:ℝ)/5) ≤ slack a b
 
 def height (m : ℕ) := 1+rho^m/rho
 def silver (i : ℕ) := height (padicValNat 2 i)
@@ -374,9 +381,9 @@ def above (D : Data) (i : ℕ) (y : ℝ) := (Icc 1 i).filter fun j => X y < D.b 
 def valid (D : Data) (T : Finset ℕ) := ∀ j ∈ T, 0 < sumPos D (prev T j) j
 def logSum (D : Data) (T : Finset ℕ) := ∑ j ∈ T, log (sumPos D (prev T j) j / D.b j)
 def powerSum (D : Data) (T : Finset ℕ) := ∑ j ∈ T, (sumPos D (prev T j) j)^r
-/-- F(y) in Section 2 with P = 0. Each S_I is the sum of positive steps. -/
+/-- F(y) with P = 0 in the paragraph of Section 2 explaining the upper bound of Section 5. -/
 def F0 (D : Data) (y : ℝ) := (X y)^r * D.avg (fun i => logSum D (above D i y))
-/-- U(y) in Section 2 for the same intervals and output law. -/
+/-- U(y) in the same upper bound, using the positive sums S_I. -/
 def U0 (D : Data) (y : ℝ) := gamma * D.avg (fun i => powerSum D (above D i y))
 def outlineBound : Prop := ∀ D : Data, law D.w → 1 < D.H → D.H ≤ D.κ →
   (∀ y ∈ Set.Ico 0 (log D.H), 0 ≤ F0 D y) →
@@ -443,7 +450,7 @@ theorem division : splitClaim := by
   field_simp
   ring
 
-/-- The split after (2.3). The indices k+1 and v+1 give positive summands on the two sides. -/
+/-- A positive-step case of the split before (2.4). The indices k+1 and v+1 give positive summands on the two sides. -/
 theorem divisionAt (D : Data) {k v j : ℕ} (hl : k+1 < v) (hr : v < j-1)
     (h : ∀ i ∈ Ioo k j, 0 < D.b i) :
     let a := sumPos D k v / D.b v
@@ -489,14 +496,9 @@ theorem outsideSilver : excessClaim := by
   obtain ⟨c,hc,hs⟩ := deviationBound
   refine ⟨c,hc,?_⟩
   intro y hy a b ha hb he
-  have hp : 0 < y := by linarith
   apply le_trans _ (hs a b ha hb)
-  apply mul_le_mul_of_nonneg_left _ hc.le
-  apply le_min (rpow_le_one_of_one_le_of_nonpos hy (by norm_num))
-  rw [show (-4:ℝ)/5=(-2:ℝ)/5*(2:ℕ) by norm_num,rpow_mul_natCast hp.le]
-  rcases he with he|he
-  · nlinarith [sq_abs (a-rho),rpow_pos_of_pos hp ((-2:ℝ)/5),sq_nonneg (b-rho)]
-  nlinarith [sq_abs (b-rho),rpow_pos_of_pos hp ((-2:ℝ)/5),sq_nonneg (a-rho)]
+  exact mul_le_mul_of_nonneg_left
+    (le_min (rpow_le_one_of_one_le_of_nonpos hy (by norm_num)) he.le) hc.le
 
 theorem skyline : figureClaim := by
   intro D k a b c j hka hab hbc hcj ha hb hc h₁ h₂ h₃ h₄ h₅ h₆
@@ -684,7 +686,7 @@ def pot0 (D : Data) (S : Finset ℕ) (y : ℝ) :=
   gamma*powerSum D S - (X y)^r*logSum D S
 def moving0 (D : Data) (i : ℕ) (y : ℝ) := (X y)^r*logSum D (above D i y)
 
-/-- Section 4 with zero added to each S_I gives the formulas of Section 2.
+/-- Setting P = 0 in (4.4) gives the special case used to explain Section 5 in Section 2.
 Taking the prefix ending at σ leaves the preceding cut k unchanged. -/
 theorem zeroRegularizer (D : Data) (y : ℝ) :
     F0 D y = X y ^ r * D.avg (fun i =>
@@ -1143,8 +1145,9 @@ theorem ratioAverage {D : Data} (hw : law D.w) (x : ℕ → ℝ) (hx : ∀ i, 0 
   rw [avgMul] at hn
   linarith
 
-/-- Section 2 after (2.4). With the change after the last cut omitted, the
-expected logarithm on the left of ratioAverage is zero. -/
+/-- The Jensen argument after (2.3) for F₀. Omitting the change after the last cut
+sets the expected logarithm on the left of ratioAverage to zero. Adding P ≥ 0 to
+each positive S_I can only increase the logarithm in (4.4). -/
 theorem nonnegativeF {D : Data} (hw : law D.w) (y : ℝ) (x : ℕ → ℝ)
     (hx : ∀ i, 0 < x i) (h : D.avg (fun i => (x i/x 0)^2) ≤ 1)
     (hs : ∀ i : Time D.n, 0 < D.w i → valid D (above D i y))
